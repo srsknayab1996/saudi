@@ -1,0 +1,113 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+
+# Environment
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
+
+# Test files
+test_*.py
+*_test.py
+tests/
+
+# Documentation
+docs/
+
+# Specific markdown files to ignore (keeping README.md)
+DEPLOYMENT_GUIDE.md
+README_Python.md
+code_explanation.md
+detailed_report.md
+documentation.md
+presentation_outline.md
+project_overview.txt
+structured_mapping.md
+real_world_strategies_documentation.md
+guide.md
+
+# Test files
+api_test.py
+quick_test.py
+response.json
+simple_server.py
+start_server.py
+test_*.py
+*_test.py
+test_*.html
+*_test.html
+tests/
+
+# Test HTML files
+test_connection.html
+test_fixes.html
+test_scenario_fix.html
+verify_fix.html
+
+# Batch files
+*.bat
+
+# Build scripts
+build.sh
+
+# Data files
+*.xlsx
+*.png
+nca_ecc_gap_analysis_report.txt
+
+# Local development requirements
+requirements.txt
+
+# Verification scripts
+verify_deployment.py
+verify_ignore.py
+
+# HTML server (not needed for Vercel)
+html_server.py
+
+# Main optimization script (functionality is in web_server.py)
+main_optimization.py
+
+# Real world strategies files (detailed JSON)
+real_world_strategies_detailed.json
+real_world_strategies_documentation.md
+real_world_strategies_guide.md

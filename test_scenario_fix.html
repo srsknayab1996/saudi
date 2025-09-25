@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Scenario Fix</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .result { margin: 20px 0; padding: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        .success { background-color: #d4edda; border-color: #c3e6cb; color: #155724; }
+        .error { background-color: #f8d7da; border-color: #f5c6cb; color: #721c24; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+        .scenario-test { margin: 10px 0; padding: 10px; background-color: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <h1>Test Scenario ID Mapping Fix</h1>
+    <button id="testButton">Test Scenario ID Mapping</button>
+    <div id="result"></div>
+
+    <script>
+        // Test the scenario ID mapping logic
+        document.getElementById('testButton').addEventListener('click', async function() {
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = '<div class="result">Testing scenario ID mapping...</div>';
+            
+            try {
+                // Mock data structure similar to what we get from the API
+                const mockData = {
+                    scenarios: {
+                        conservative: {
+                            name: 'Resource Optimization',
+                            budget: 1500000,
+                            minCoverage: 95,
+                            results: {
+                                pulp: { status: 'optimal', totalCost: 1450000, coverage: 100.0, efficiency: 2.0, roleCount: 6 }
+                            }
+                        },
+                        standard: {
+                            name: 'Risk-Based',
+                            budget: 1500000,
+                            minCoverage: 95,
+                            results: {
+                                pulp: { status: 'optimal', totalCost: 1530000, coverage: 100.0, efficiency: 1.8, roleCount: 9 }
+                            }
+                        },
+                        comprehensive: {
+                            name: 'Comprehensive',
+                            budget: 1500000,
+                            minCoverage: 100,
+                            results: {
+                                pulp: { status: 'optimal', totalCost: 1450000, coverage: 100.0, efficiency: 2.0, roleCount: 6 }
+                            }
+                        }
+                    }
+                };
+                
+                // Test the new mapping logic
+                const scenarioIdMap = {
+                    'Resource Optimization': 'conservative-results',
+                    'Risk-Based': 'standard-results',
+                    'Comprehensive': 'comprehensive-results'
+                };
+                
+                let testResults = '';
+                
+                Object.entries(mockData.scenarios).forEach(([key, scenario]) => {
+                    const elementId = scenarioIdMap[scenario.name];
+                    if (elementId) {
+                        testResults += `
+                            <div class="scenario-test">
+                                <strong>Scenario:</strong> ${scenario.name}<br>
+                                <strong>Key:</strong> ${key}<br>
+                                <strong>Mapped Element ID:</strong> ${elementId}<br>
+                                <strong>Status:</strong> <span style="color: green;">✅ Correctly mapped</span>
+                            </div>
+                        `;
+                    } else {
+                        testResults += `
+                            <div class="scenario-test">
+                                <strong>Scenario:</strong> ${scenario.name}<br>
+                                <strong>Key:</strong> ${key}<br>
+                                <strong>Status:</strong> <span style="color: red;">❌ No mapping found</span>
+                            </div>
+                        `;
+                    }
+                });
+                
+                resultDiv.innerHTML = `
+                    <div class="result success">
+                        <h2>✅ Scenario ID Mapping Test Results</h2>
+                        ${testResults}
+                        <p>All scenarios should now display correctly when you click "Load Python Analysis"!</p>
+                    </div>
+                `;
+            } catch (error) {
+                resultDiv.innerHTML = `
+                    <div class="result error">
+                        <h2>❌ Error</h2>
+                        <p>${error.message}</p>
+                    </div>
+                `;
+            }
+        });
+    </script>
+</body>
+</html>

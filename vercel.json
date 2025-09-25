@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "web_server.py",
+      "use": "@vercel/python",
+      "config": {
+        "runtime": "python3.9",
+        "maxLambdaSize": "50mb"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "web_server.py"
+    }
+  ],
+  "env": {
+    "FLASK_APP": "web_server.py",
+    "FLASK_ENV": "production"
+  },
+  "buildCommand": "pip install -r vercel_requirements.txt"
+}

@@ -1,0 +1,19 @@
+OPTIMAL JOB ROLE ALLOCATION FOR COMPLIANCE WITH NCA-ECC CONTROLS USING THE SAUDI CYBERSECURITY WORKFORCE FRAMEWORK
+
+Introduction of Project 
+In today's rapidly evolving cyber threat landscape, organizations must adopt robust and well-structured security frameworks to safeguard their digital assets. This research presents an innovative approach that integrates the National Cybersecurity Authority's (NCA) Essential Cybersecurity Controls (ECC) with the Saudi Cybersecurity Workforce Framework (SCyWF). The objective is to align regulatory cybersecurity controls with practical workforce deployment for enhanced compliance and operational efficiency.
+
+About your base paper (existing work) 
+The existing work primarily focuses on implementing individual cybersecurity frameworks, either addressing control compliance or workforce structuring in isolation. Prior studies have explored mapping cybersecurity controls to tasks and skillsets but lack a comprehensive integration between NCA ECC and SCyWF.
+
+Disadvantages in the existing work 
+Existing models do not provide an optimized, cost-effective mapping of job roles to regulatory control requirements.
+
+About your project work (proposed work) 
+Our proposed work develops a systematic mapping process between SCyWF tasks and NCA ECC controls, ensuring regulatory compliance while maximizing workforce utilization. We introduce an optimization model that identifies the most critical job roles to efficiently fulfill ECC requirements.
+
+About the technology, domain usage, algorithm used in proposed work 
+The project operates in the cybersecurity governance and workforce optimization domain. It leverages optimization algorithms to minimize cost while ensuring full coverage of regulatory controls. The model uses data-driven mapping and role prioritization to recommend workforce configurations aligned with compliance goals.
+
+Advantages of proposed work over existing work 
+The proposed model offers a cost-optimized, role-prioritized approach that ensures complete regulatory compliance with minimal resource allocation.

@@ -1,0 +1,894 @@
+{
+  "Resource Optimization": {
+    "status": "optimal",
+    "method": "Resource Minimization",
+    "strategy": "Minimize number of roles/employees",
+    "selected_roles": [
+      {
+        "id": "CISO",
+        "name": "Chief Information Security Officer",
+        "level": "Executive",
+        "annual_cost": 450000,
+        "skills": [
+          "Leadership",
+          "Risk Management",
+          "Governance",
+          "Strategy"
+        ],
+        "controls": [
+          "ECC-01",
+          "ECC-02",
+          "ECC-08",
+          "ECC-09"
+        ],
+        "experience_years": 15
+      },
+      {
+        "id": "SEC-ARCH",
+        "name": "Security Architect",
+        "level": "Senior",
+        "annual_cost": 280000,
+        "skills": [
+          "System Design",
+          "Security Architecture",
+          "Risk Assessment"
+        ],
+        "controls": [
+          "ECC-03",
+          "ECC-04",
+          "ECC-10"
+        ],
+        "experience_years": 10
+      },
+      {
+        "id": "SOC-MGR",
+        "name": "SOC Manager",
+        "level": "Senior",
+        "annual_cost": 220000,
+        "skills": [
+          "Team Management",
+          "Incident Response",
+          "Monitoring"
+        ],
+        "controls": [
+          "ECC-06",
+          "ECC-07",
+          "ECC-08"
+        ],
+        "experience_years": 8
+      },
+      {
+        "id": "SEC-ANALYST",
+        "name": "Security Analyst",
+        "level": "Mid",
+        "annual_cost": 120000,
+        "skills": [
+          "Threat Analysis",
+          "Monitoring",
+          "Investigation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-06",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "DATA-PROT",
+        "name": "Data Protection Officer",
+        "level": "Senior",
+        "annual_cost": 200000,
+        "skills": [
+          "Data Privacy",
+          "Compliance",
+          "Risk Management"
+        ],
+        "controls": [
+          "ECC-02",
+          "ECC-11"
+        ],
+        "experience_years": 7
+      },
+      {
+        "id": "COMPLIANCE",
+        "name": "Compliance Officer",
+        "level": "Senior",
+        "annual_cost": 180000,
+        "skills": [
+          "Regulatory Compliance",
+          "Audit",
+          "Documentation"
+        ],
+        "controls": [
+          "ECC-11",
+          "ECC-12"
+        ],
+        "experience_years": 8
+      }
+    ],
+    "total_cost": 1450000,
+    "coverage_percentage": 100.0,
+    "controls_covered": [
+      "ECC-03",
+      "ECC-09",
+      "ECC-10",
+      "ECC-12",
+      "ECC-02",
+      "ECC-01",
+      "ECC-06",
+      "ECC-07",
+      "ECC-05",
+      "ECC-08",
+      "ECC-11",
+      "ECC-04"
+    ],
+    "role_count": 6,
+    "efficiency_score": 2.0,
+    "savings_vs_full_team": "530000"
+  },
+  "Skill Utilization": {
+    "status": "optimal",
+    "method": "Skill Utilization Optimization",
+    "strategy": "Use existing skills instead of hiring",
+    "selected_roles": [
+      {
+        "id": "SEC-ANALYST",
+        "name": "Security Analyst",
+        "level": "Mid",
+        "annual_cost": 120000,
+        "skills": [
+          "Threat Analysis",
+          "Monitoring",
+          "Investigation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-06",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "RISK-ANALYST",
+        "name": "Risk Analyst",
+        "level": "Mid",
+        "annual_cost": 110000,
+        "skills": [
+          "Risk Assessment",
+          "Business Analysis",
+          "Reporting"
+        ],
+        "controls": [
+          "ECC-01",
+          "ECC-05"
+        ],
+        "experience_years": 4
+      },
+      {
+        "id": "SOC-MGR",
+        "name": "SOC Manager",
+        "level": "Senior",
+        "annual_cost": 220000,
+        "skills": [
+          "Team Management",
+          "Incident Response",
+          "Monitoring"
+        ],
+        "controls": [
+          "ECC-06",
+          "ECC-07",
+          "ECC-08"
+        ],
+        "experience_years": 8
+      },
+      {
+        "id": "NET-SEC",
+        "name": "Network Security Engineer",
+        "level": "Mid",
+        "annual_cost": 130000,
+        "skills": [
+          "Network Security",
+          "Firewall Management",
+          "Intrusion Detection"
+        ],
+        "controls": [
+          "ECC-10",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "INCIDENT-RESP",
+        "name": "Incident Response Specialist",
+        "level": "Mid",
+        "annual_cost": 150000,
+        "skills": [
+          "Incident Handling",
+          "Forensics",
+          "Recovery"
+        ],
+        "controls": [
+          "ECC-08",
+          "ECC-09"
+        ],
+        "experience_years": 6
+      },
+      {
+        "id": "VULN-MGR",
+        "name": "Vulnerability Manager",
+        "level": "Mid",
+        "annual_cost": 140000,
+        "skills": [
+          "Vulnerability Assessment",
+          "Risk Analysis",
+          "Remediation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-11"
+        ],
+        "experience_years": 6
+      },
+      {
+        "id": "COMPLIANCE",
+        "name": "Compliance Officer",
+        "level": "Senior",
+        "annual_cost": 180000,
+        "skills": [
+          "Regulatory Compliance",
+          "Audit",
+          "Documentation"
+        ],
+        "controls": [
+          "ECC-11",
+          "ECC-12"
+        ],
+        "experience_years": 8
+      },
+      {
+        "id": "SEC-ARCH",
+        "name": "Security Architect",
+        "level": "Senior",
+        "annual_cost": 280000,
+        "skills": [
+          "System Design",
+          "Security Architecture",
+          "Risk Assessment"
+        ],
+        "controls": [
+          "ECC-03",
+          "ECC-04",
+          "ECC-10"
+        ],
+        "experience_years": 10
+      },
+      {
+        "id": "DATA-PROT",
+        "name": "Data Protection Officer",
+        "level": "Senior",
+        "annual_cost": 200000,
+        "skills": [
+          "Data Privacy",
+          "Compliance",
+          "Risk Management"
+        ],
+        "controls": [
+          "ECC-02",
+          "ECC-11"
+        ],
+        "experience_years": 7
+      }
+    ],
+    "total_cost": 1288500.0,
+    "coverage_percentage": 100.0,
+    "controls_covered": [
+      "ECC-03",
+      "ECC-10",
+      "ECC-09",
+      "ECC-12",
+      "ECC-02",
+      "ECC-01",
+      "ECC-06",
+      "ECC-07",
+      "ECC-05",
+      "ECC-08",
+      "ECC-11",
+      "ECC-04"
+    ],
+    "role_count": 9,
+    "training_savings": 241500.0,
+    "original_cost": 1530000
+  },
+  "Workload Balancing": {
+    "status": "optimal",
+    "method": "Workload Balancing",
+    "strategy": "Distribute responsibilities evenly",
+    "selected_roles": [
+      {
+        "id": "RISK-ANALYST",
+        "name": "Risk Analyst",
+        "level": "Mid",
+        "annual_cost": 110000,
+        "skills": [
+          "Risk Assessment",
+          "Business Analysis",
+          "Reporting"
+        ],
+        "controls": [
+          "ECC-01",
+          "ECC-05"
+        ],
+        "experience_years": 4
+      },
+      {
+        "id": "NET-SEC",
+        "name": "Network Security Engineer",
+        "level": "Mid",
+        "annual_cost": 130000,
+        "skills": [
+          "Network Security",
+          "Firewall Management",
+          "Intrusion Detection"
+        ],
+        "controls": [
+          "ECC-10",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "VULN-MGR",
+        "name": "Vulnerability Manager",
+        "level": "Mid",
+        "annual_cost": 140000,
+        "skills": [
+          "Vulnerability Assessment",
+          "Risk Analysis",
+          "Remediation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-11"
+        ],
+        "experience_years": 6
+      },
+      {
+        "id": "INCIDENT-RESP",
+        "name": "Incident Response Specialist",
+        "level": "Mid",
+        "annual_cost": 150000,
+        "skills": [
+          "Incident Handling",
+          "Forensics",
+          "Recovery"
+        ],
+        "controls": [
+          "ECC-08",
+          "ECC-09"
+        ],
+        "experience_years": 6
+      },
+      {
+        "id": "COMPLIANCE",
+        "name": "Compliance Officer",
+        "level": "Senior",
+        "annual_cost": 180000,
+        "skills": [
+          "Regulatory Compliance",
+          "Audit",
+          "Documentation"
+        ],
+        "controls": [
+          "ECC-11",
+          "ECC-12"
+        ],
+        "experience_years": 8
+      },
+      {
+        "id": "DATA-PROT",
+        "name": "Data Protection Officer",
+        "level": "Senior",
+        "annual_cost": 200000,
+        "skills": [
+          "Data Privacy",
+          "Compliance",
+          "Risk Management"
+        ],
+        "controls": [
+          "ECC-02",
+          "ECC-11"
+        ],
+        "experience_years": 7
+      },
+      {
+        "id": "SEC-ANALYST",
+        "name": "Security Analyst",
+        "level": "Mid",
+        "annual_cost": 120000,
+        "skills": [
+          "Threat Analysis",
+          "Monitoring",
+          "Investigation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-06",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "SEC-ARCH",
+        "name": "Security Architect",
+        "level": "Senior",
+        "annual_cost": 280000,
+        "skills": [
+          "System Design",
+          "Security Architecture",
+          "Risk Assessment"
+        ],
+        "controls": [
+          "ECC-03",
+          "ECC-04",
+          "ECC-10"
+        ],
+        "experience_years": 10
+      }
+    ],
+    "total_cost": 1310000,
+    "coverage_percentage": 100.0,
+    "controls_covered": [
+      "ECC-03",
+      "ECC-09",
+      "ECC-12",
+      "ECC-02",
+      "ECC-07",
+      "ECC-01",
+      "ECC-06",
+      "ECC-05",
+      "ECC-10",
+      "ECC-08",
+      "ECC-11",
+      "ECC-04"
+    ],
+    "role_count": 8,
+    "workload_distribution": {
+      "RISK-ANALYST": 2,
+      "NET-SEC": 2,
+      "VULN-MGR": 2,
+      "INCIDENT-RESP": 2,
+      "COMPLIANCE": 2,
+      "DATA-PROT": 2,
+      "SEC-ANALYST": 3,
+      "SEC-ARCH": 3
+    },
+    "balance_score": 1,
+    "max_workload": 3
+  },
+  "Risk-Based": {
+    "status": "optimal",
+    "method": "Risk-Based Optimization",
+    "strategy": "Prioritize by risk criticality",
+    "selected_roles": [
+      {
+        "id": "RISK-ANALYST",
+        "name": "Risk Analyst",
+        "level": "Mid",
+        "annual_cost": 110000,
+        "skills": [
+          "Risk Assessment",
+          "Business Analysis",
+          "Reporting"
+        ],
+        "controls": [
+          "ECC-01",
+          "ECC-05"
+        ],
+        "experience_years": 4
+      },
+      {
+        "id": "SEC-ANALYST",
+        "name": "Security Analyst",
+        "level": "Mid",
+        "annual_cost": 120000,
+        "skills": [
+          "Threat Analysis",
+          "Monitoring",
+          "Investigation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-06",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "NET-SEC",
+        "name": "Network Security Engineer",
+        "level": "Mid",
+        "annual_cost": 130000,
+        "skills": [
+          "Network Security",
+          "Firewall Management",
+          "Intrusion Detection"
+        ],
+        "controls": [
+          "ECC-10",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "INCIDENT-RESP",
+        "name": "Incident Response Specialist",
+        "level": "Mid",
+        "annual_cost": 150000,
+        "skills": [
+          "Incident Handling",
+          "Forensics",
+          "Recovery"
+        ],
+        "controls": [
+          "ECC-08",
+          "ECC-09"
+        ],
+        "experience_years": 6
+      },
+      {
+        "id": "VULN-MGR",
+        "name": "Vulnerability Manager",
+        "level": "Mid",
+        "annual_cost": 140000,
+        "skills": [
+          "Vulnerability Assessment",
+          "Risk Analysis",
+          "Remediation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-11"
+        ],
+        "experience_years": 6
+      },
+      {
+        "id": "DATA-PROT",
+        "name": "Data Protection Officer",
+        "level": "Senior",
+        "annual_cost": 200000,
+        "skills": [
+          "Data Privacy",
+          "Compliance",
+          "Risk Management"
+        ],
+        "controls": [
+          "ECC-02",
+          "ECC-11"
+        ],
+        "experience_years": 7
+      },
+      {
+        "id": "SOC-MGR",
+        "name": "SOC Manager",
+        "level": "Senior",
+        "annual_cost": 220000,
+        "skills": [
+          "Team Management",
+          "Incident Response",
+          "Monitoring"
+        ],
+        "controls": [
+          "ECC-06",
+          "ECC-07",
+          "ECC-08"
+        ],
+        "experience_years": 8
+      },
+      {
+        "id": "SEC-ARCH",
+        "name": "Security Architect",
+        "level": "Senior",
+        "annual_cost": 280000,
+        "skills": [
+          "System Design",
+          "Security Architecture",
+          "Risk Assessment"
+        ],
+        "controls": [
+          "ECC-03",
+          "ECC-04",
+          "ECC-10"
+        ],
+        "experience_years": 10
+      },
+      {
+        "id": "COMPLIANCE",
+        "name": "Compliance Officer",
+        "level": "Senior",
+        "annual_cost": 180000,
+        "skills": [
+          "Regulatory Compliance",
+          "Audit",
+          "Documentation"
+        ],
+        "controls": [
+          "ECC-11",
+          "ECC-12"
+        ],
+        "experience_years": 8
+      }
+    ],
+    "total_cost": 1530000,
+    "coverage_percentage": 100.0,
+    "critical_coverage_percentage": 100.0,
+    "controls_covered": [
+      "ECC-03",
+      "ECC-09",
+      "ECC-12",
+      "ECC-02",
+      "ECC-07",
+      "ECC-06",
+      "ECC-01",
+      "ECC-05",
+      "ECC-10",
+      "ECC-08",
+      "ECC-11",
+      "ECC-04"
+    ],
+    "critical_controls_covered": 4,
+    "role_count": 9
+  },
+  "Time Optimization": {
+    "status": "optimal",
+    "method": "Time-to-Compliance Optimization",
+    "strategy": "Optimize for compliance speed",
+    "selected_roles": [
+      {
+        "id": "CISO",
+        "name": "Chief Information Security Officer",
+        "level": "Executive",
+        "annual_cost": 450000,
+        "skills": [
+          "Leadership",
+          "Risk Management",
+          "Governance",
+          "Strategy"
+        ],
+        "controls": [
+          "ECC-01",
+          "ECC-02",
+          "ECC-08",
+          "ECC-09"
+        ],
+        "experience_years": 15
+      },
+      {
+        "id": "SEC-ANALYST",
+        "name": "Security Analyst",
+        "level": "Mid",
+        "annual_cost": 120000,
+        "skills": [
+          "Threat Analysis",
+          "Monitoring",
+          "Investigation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-06",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "VULN-MGR",
+        "name": "Vulnerability Manager",
+        "level": "Mid",
+        "annual_cost": 140000,
+        "skills": [
+          "Vulnerability Assessment",
+          "Risk Analysis",
+          "Remediation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-11"
+        ],
+        "experience_years": 6
+      },
+      {
+        "id": "COMPLIANCE",
+        "name": "Compliance Officer",
+        "level": "Senior",
+        "annual_cost": 180000,
+        "skills": [
+          "Regulatory Compliance",
+          "Audit",
+          "Documentation"
+        ],
+        "controls": [
+          "ECC-11",
+          "ECC-12"
+        ],
+        "experience_years": 8
+      },
+      {
+        "id": "SEC-ARCH",
+        "name": "Security Architect",
+        "level": "Senior",
+        "annual_cost": 280000,
+        "skills": [
+          "System Design",
+          "Security Architecture",
+          "Risk Assessment"
+        ],
+        "controls": [
+          "ECC-03",
+          "ECC-04",
+          "ECC-10"
+        ],
+        "experience_years": 10
+      }
+    ],
+    "total_cost": 1170000,
+    "coverage_percentage": 100.0,
+    "controls_covered": [
+      "ECC-03",
+      "ECC-09",
+      "ECC-12",
+      "ECC-10",
+      "ECC-02",
+      "ECC-01",
+      "ECC-06",
+      "ECC-07",
+      "ECC-05",
+      "ECC-08",
+      "ECC-11",
+      "ECC-04"
+    ],
+    "role_count": 5,
+    "implementation_time_days": 75,
+    "deadline_met": true
+  },
+  "Compliance Coverage": {
+    "status": "optimal",
+    "method": "Compliance Coverage Optimization",
+    "strategy": "100% coverage with minimal overlap",
+    "selected_roles": [
+      {
+        "id": "RISK-ANALYST",
+        "name": "Risk Analyst",
+        "level": "Mid",
+        "annual_cost": 110000,
+        "skills": [
+          "Risk Assessment",
+          "Business Analysis",
+          "Reporting"
+        ],
+        "controls": [
+          "ECC-01",
+          "ECC-05"
+        ],
+        "experience_years": 4
+      },
+      {
+        "id": "DATA-PROT",
+        "name": "Data Protection Officer",
+        "level": "Senior",
+        "annual_cost": 200000,
+        "skills": [
+          "Data Privacy",
+          "Compliance",
+          "Risk Management"
+        ],
+        "controls": [
+          "ECC-02",
+          "ECC-11"
+        ],
+        "experience_years": 7
+      },
+      {
+        "id": "SEC-ARCH",
+        "name": "Security Architect",
+        "level": "Senior",
+        "annual_cost": 280000,
+        "skills": [
+          "System Design",
+          "Security Architecture",
+          "Risk Assessment"
+        ],
+        "controls": [
+          "ECC-03",
+          "ECC-04",
+          "ECC-10"
+        ],
+        "experience_years": 10
+      },
+      {
+        "id": "SEC-ANALYST",
+        "name": "Security Analyst",
+        "level": "Mid",
+        "annual_cost": 120000,
+        "skills": [
+          "Threat Analysis",
+          "Monitoring",
+          "Investigation"
+        ],
+        "controls": [
+          "ECC-05",
+          "ECC-06",
+          "ECC-07"
+        ],
+        "experience_years": 5
+      },
+      {
+        "id": "SOC-MGR",
+        "name": "SOC Manager",
+        "level": "Senior",
+        "annual_cost": 220000,
+        "skills": [
+          "Team Management",
+          "Incident Response",
+          "Monitoring"
+        ],
+        "controls": [
+          "ECC-06",
+          "ECC-07",
+          "ECC-08"
+        ],
+        "experience_years": 8
+      },
+      {
+        "id": "INCIDENT-RESP",
+        "name": "Incident Response Specialist",
+        "level": "Mid",
+        "annual_cost": 150000,
+        "skills": [
+          "Incident Handling",
+          "Forensics",
+          "Recovery"
+        ],
+        "controls": [
+          "ECC-08",
+          "ECC-09"
+        ],
+        "experience_years": 6
+      },
+      {
+        "id": "COMPLIANCE",
+        "name": "Compliance Officer",
+        "level": "Senior",
+        "annual_cost": 180000,
+        "skills": [
+          "Regulatory Compliance",
+          "Audit",
+          "Documentation"
+        ],
+        "controls": [
+          "ECC-11",
+          "ECC-12"
+        ],
+        "experience_years": 8
+      }
+    ],
+    "total_cost": 1260000,
+    "coverage_percentage": 100.0,
+    "controls_covered": [
+      "ECC-03",
+      "ECC-09",
+      "ECC-12",
+      "ECC-02",
+      "ECC-01",
+      "ECC-06",
+      "ECC-07",
+      "ECC-05",
+      "ECC-10",
+      "ECC-08",
+      "ECC-11",
+      "ECC-04"
+    ],
+    "role_count": 7,
+    "overlap_count": 5,
+    "perfect_coverage": true
+  }
+}

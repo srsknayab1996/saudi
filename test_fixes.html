@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Fixes</title>
+</head>
+<body>
+    <h1>Test JavaScript Fixes</h1>
+    <button id="testTransform">Test Data Transformation</button>
+    <div id="result"></div>
+
+    <script>
+        // Test the transformStrategyResult function logic
+        function transformStrategyResult(strategyData) {
+            if (!strategyData || strategyData.status === 'error') {
+                return { status: 'error' };
+            }
+            
+            return {
+                status: strategyData.status || 'unknown',
+                method: strategyData.method || 'unknown',
+                strategy: strategyData.strategy || '',
+                totalCost: strategyData.total_cost || strategyData.totalCost || 0,
+                coverage: strategyData.coverage_percentage || strategyData.coveragePercentage || 0,
+                efficiency: strategyData.efficiency_score || strategyData.efficiencyScore || 0,
+                roleCount: strategyData.role_count || strategyData.roleCount || 0,
+                selectedRoles: strategyData.selected_roles || strategyData.selectedRoles || []
+            };
+        }
+
+        document.getElementById('testTransform').addEventListener('click', async function() {
+            try {
+                // Fetch real data from the API
+                const response = await fetch('http://localhost:5000/api/optimization/real-world-strategies');
+                const data = await response.json();
+                
+                // Test transformation of one strategy
+                const transformed = transformStrategyResult(data.strategies.resource_minimization);
+                
+                document.getElementById('result').innerHTML = 
+                    '<h2>Transformed Data:</h2>' +
+                    '<pre>' + JSON.stringify(transformed, null, 2) + '</pre>' +
+                    '<h2>Original Data:</h2>' +
+                    '<pre>' + JSON.stringify(data.strategies.resource_minimization, null, 2) + '</pre>';
+            } catch (error) {
+                document.getElementById('result').innerHTML = '<p>Error: ' + error.message + '</p>';
+            }
+        });
+    </script>
+</body>
+</html>
